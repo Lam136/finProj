@@ -20,14 +20,14 @@
     ---
   <h3>Project Background and Process</h3>
 <p>The research sources its data from Our World In Data. The project's goal intially sought to measure how I spend my hours on electronic and non-electronic hobbies,
- but had to be removed due to the lack of readily available time record datas from the electronics. It now focuses on health to study would could be inferred of what affects life expectancies from varying countries and check if
+ but had to be removed due to the lack of readily available time record data from the electronics. It now focuses on health to study would could affect life expectancies from varying countries and check if
 the findings are consistent with relevant literature. The countries were chosen based on my companions' nationalities or ethnicities.</p>
   
 <iframe src="buttons.html" width="100%" height="500px" style="border:none;"></iframe>
-  <p>Summarized Methods: The graph intially started as a standard image, but adjusted to be interactable after Proffessor Pitigala's feedback. 
+  <p>Summarized Methods: The graph intially started as a standard image, but adjusted to be interactable after Professor Pitigala's feedback. 
     The operable parts of the data was made with plotly and plotly.graph_objects(). The following countries were concatenated into a new data frame to prepare for the graph.
   Then, the trend line for the graph was calculated by multiplying the slope with the x-variable (year) and subtracted by the intercept.
-   To represent the country data according to the buttons, each was coded into traces for holding values and annotations for the layout. The buttons were then coded with the update_layout() method
+   To represent the country data according to the buttons, each nation was coded into traces for holding values and annotations for the layout. The buttons were then coded with the update_layout() method
     along with ranges' limits, anchors to hold the graph in place, axes' tick adjustments, etc.</p>
   <p>The average lifespan across all of the countries is 80.36 years as reported from 2023. The most significant change is Korea's low rates 
     in the start of the graph at 22.26 years, but improves to 84.33 years in life-expectancy, which 3.79 times its initial range from 1950. 
