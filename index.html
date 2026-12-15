@@ -21,10 +21,10 @@
 
 <p>The graph here holds the average life expectancy for each country according to the year.</p>
 <iframe src="buttons.html" width="100%" height="500px" style="border:none;"></iframe>
-  <p>Summarized Methods: The following countries were concatenated into a new data frame to prepare for the graph.
+  <p>Summarized Methods: The interactable nature of the data was made with plotly and plotly.graph_objects(). The following countries were concatenated into a new data frame to prepare for the graph.
   Then, the trend line for the graph was calculated by multiplying the slope with the x-variable (year) and subtracted by the intercept.
-   To represent the country data according to the buttons, each was coded into traces for holding values and annotations for layout. The buttons were then coded with update_layout() method
-    along with range limits, anchors, etc.</p>
+   To represent the country data according to the buttons, each was coded into traces for holding values and annotations for the layout. The buttons were then coded with the update_layout() method
+    along with ranges' limits, anchors to hold the graph in place, etc.</p>
 
   <h3>What Is Purchasing Power Parity (PPP)?</h3>
   <p>PPP is an macroeconomic tool for comparing buying power of different currencies, acting as a formula for international currency (The Investopedia Team, 2026).
@@ -32,10 +32,12 @@
     which helps compare costs of living and overall economic strength.</p>
   
 <iframe src="3d.html" width="100%" height="500px" style="border:none;"></iframe>
-  <p>Summarized Methods: The raw data for health expenditure per capita starts with 4874 rows × 4 columns, and adjusts to 144 rows x 4 columns after being merged with the life expectancy data. 
-    </p>
+  <p>Summarized Methods: The raw data for health expenditure per capita starts with 4874 rows × 4 columns, and adjusts to 144 rows x 4 columns after being merged with the life expectancy data, which lowers the sample size for analysis significantly.
+    The interactable nature of the data was made with plotly. 
+    The x-value is 'Current health expenditure per capita, PPP (current international $)', y-value as Year', and z-value as 'Life expectancy.'</p>
+  
 <p>Other countries pay significantly less than the U.S. does, yet still maintain higher life expectancies. The United States’ average is 79 years with 13.47k PPP costs in 2023, while South Korea is at 84 years
-    with 4,797.58 PPP costs in 2023. It can be inferred that spending more on healthcare does not guarantee better healthcare because despite the U.S. paying more for healthcare per capita compared to other countries, it still lags behind in life expectancy.
+    with 4,797.58 PPP costs in 2023. The data is consistent with literature findings covering wellness, that spending more on healthcare does not guarantee better healthcare because despite the U.S. paying more for healthcare per capita compared to other countries, it still lags behind in life expectancy.
   However, over focusing on healthcare policy shifts attention away from other policies that can improve health and reduce mortality in the U.S. 
 because social policies may also better health (Reynolds, Megan, and Mauricio, 2018). If U.S. spendings increased for education and incapacity. Healthcare explains only a segment of life expectancy.
   </p>
