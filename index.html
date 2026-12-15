@@ -19,24 +19,36 @@
   </p>3. How does health expenditure per capita relate to life expectancies?</p>
     
 
-<p>The graph here holds the average life expectancy for each country according to the year. </p>
+<p>The graph here holds the average life expectancy for each country according to the year.</p>
 <iframe src="buttons.html" width="100%" height="500px" style="border:none;"></iframe>
-  <p>China has a significant drop in the 60s due to a famine.Vietnam drops around the 50s to 70s due to the Vietnam war. Korea’s life expectancy starts below all other countries due to the Korean War.
-Korea Large drop is due to Korean War, but improves from 22.26-84.33 growing by 3.79 times since 1950. U.S. 68.06 to 79.3 .
-The Great Chinese Famine (1959–1961) is the deadliest famine in human history, killing an estimated 15 to 55 million people which. At its lowest is 33.42, but is now at 77.95 so 2.33 time growth. 
-Vietnam war has a bit of a drop.</p>
+  <p>Summarized Methods: The following countries were concatenated into a new data frame to prepare for the graph.
+  Then, the trend line for the graph was calculated by multiplying the slope with the x-variable (year) and subtracted by the intercept.
+   To represent the country data according to the buttons, each was coded into traces for holding values and annotations for layout. The buttons were then coded with update_layout() method
+    along with range limits, anchors, etc.</p>
+
+  <h3>What Is Purchasing Power Parity (PPP)?</h3>
+  <p>PPP is an macroeconomic tool for comparing buying power of different currencies, acting as a formula for international currency (The Investopedia Team, 2026).
+    It uses a common “basket of goods” to calculate the exchange rate for how much the basket would cost in other countries, 
+    which helps compare costs of living and overall economic strength.</p>
   
 <iframe src="3d.html" width="100%" height="500px" style="border:none;"></iframe>
-  <p>The raw data for health expenditure per capita starts with 4874 rows × 4 columns, and adjusts to 144 rows x 4 columns aster being merged with the life expectancy data. 
-    Other countries pay significantly less than the U.S. does, yet still maintain higher life expectancies. The United States’ average is 79 years with 13.47k PPP costs in 2023, while South Korea is at 84 years
-    with 4,797.58 PPP costs in 2023.</p>
-<p>It can be inferred that spending more on healthcare does not guarantee better healthcare because despite the U.S. paying more for healthcare per capita compared to other countries, it still lags behind in life expectancy.
+  <p>Summarized Methods: The raw data for health expenditure per capita starts with 4874 rows × 4 columns, and adjusts to 144 rows x 4 columns after being merged with the life expectancy data. 
+    </p>
+<p>Other countries pay significantly less than the U.S. does, yet still maintain higher life expectancies. The United States’ average is 79 years with 13.47k PPP costs in 2023, while South Korea is at 84 years
+    with 4,797.58 PPP costs in 2023. It can be inferred that spending more on healthcare does not guarantee better healthcare because despite the U.S. paying more for healthcare per capita compared to other countries, it still lags behind in life expectancy.
   However, over focusing on healthcare policy shifts attention away from other policies that can improve health and reduce mortality in the U.S. 
 because social policies may also better health (Reynolds, Megan, and Mauricio, 2018). If U.S. spendings increased for education and incapacity. Healthcare explains only a segment of life expectancy.
   </p>
 
+  <h3>Limits</h3>
+  <p>The methodology is limited as correlation is not causation. The project focuses more on data than on qualitative information, which leaves more room for expanding on what prolongs or shortens life expectancies.
+    The data is limited as the cause of deaths are not quantified, which leaves a blind spot for other variables that could affect how long someone lives.
+    If the research were to be expanded, it should combine more qualitative information with quantitative and use datasets outside of healthcare for a more thorough analysis (e.g. education).
+</p>
+  ---
   <h3>Resources</h3>
   <p>Reynolds, Megan M, and Mauricio Avendano. “Social Policy Expenditures and Life Expectancy in High-Income Countries.” American Journal of Preventive Medicine, U.S. National Library of Medicine, Jan. 2018, pmc.ncbi.nlm.nih.gov/articles/PMC5739520/.</p>
+<p>The Investopedia Team. “What Is Purchasing Power Parity (PPP), and How Is It Calculated?” Investopedia, 11 May 2026, www.investopedia.com/updates/purchasing-power-parity-ppp/.</p>
 </head>
 </body>
 </html>
