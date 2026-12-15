@@ -17,15 +17,25 @@
   </p>2. What does the trend between the life expectancies tell us?</p>
     
   </p>3. How does health expenditure per capita relate to life expectancies?</p>
-    
-
-<p>The graph here holds the average life expectancy for each country according to the year.</p>
+    ---
+  <h3>Project Background and Process</h3>
+<p>The research sources its data from Our World In Data. The project's goal intially sought to measure how I spend my hours on electronic and non-electronic hobbies,
+ but had to be removed due to the lack of readily available time record datas from the electronics. It now focuses on health to study would could be inferred of what affects life expectancies from varying countries and check if
+the findings are consistent with relevant literature. The countries were chosen based on my companions' nationalities or ethnicities.</p>
+  
 <iframe src="buttons.html" width="100%" height="500px" style="border:none;"></iframe>
-  <p>Summarized Methods: The interactable nature of the data was made with plotly and plotly.graph_objects(). The following countries were concatenated into a new data frame to prepare for the graph.
+  <p>Summarized Methods: The graph intially started as a standard image, but adjusted to be interactable after Proffessor Pitigala's feedback. 
+    The operable parts of the data was made with plotly and plotly.graph_objects(). The following countries were concatenated into a new data frame to prepare for the graph.
   Then, the trend line for the graph was calculated by multiplying the slope with the x-variable (year) and subtracted by the intercept.
    To represent the country data according to the buttons, each was coded into traces for holding values and annotations for the layout. The buttons were then coded with the update_layout() method
-    along with ranges' limits, anchors to hold the graph in place, etc.</p>
-
+    along with ranges' limits, anchors to hold the graph in place, axes' tick adjustments, etc.</p>
+  <p>The average lifespan across all of the countries is 80.36 years as reported from 2023. The most significant change is Korea's low rates 
+    in the start of the graph at 22.26 years, but improves to 84.33 years in life-expectancy, which 3.79 times its initial range from 1950. 
+  China reaches its lowest point at 33.42 years, but reaches 77.95 years as of 2023, which is 2.33 times its former.</p>
+  <p>All of the data suggests gradual growth in the average human lifespan, with its outliers lagging in some parts due to special circumstances. For instance, 
+  China's abrupt drop in the 50s to 60s is due to the Great Chinese Famine, the deadliest starvation in human history (Smil, 1999). The visual would have more nuance if
+   it had subgroups for the countries based on whether the area is urban, suburban, or rural to add more parameters. </p>
+  
   <h3>What Is Purchasing Power Parity (PPP)?</h3>
   <p>PPP is an macroeconomic tool for comparing buying power of different currencies, acting as a formula for international currency (The Investopedia Team, 2026).
     It uses a common “basket of goods” to calculate the exchange rate for how much the basket would cost in other countries, 
@@ -36,21 +46,24 @@
     The interactable nature of the data was made with plotly. 
     The x-value is 'Current health expenditure per capita, PPP (current international $)', y-value as Year', and z-value as 'Life expectancy.'</p>
   
-<p>Other countries pay significantly less than the U.S. does, yet still maintain higher life expectancies. The United States’ average is 79 years with 13.47k PPP costs in 2023, while South Korea is at 84 years
-    with 4,797.58 PPP costs in 2023. The data is consistent with literature findings covering wellness, that spending more on healthcare does not guarantee better healthcare because despite the U.S. paying more for healthcare per capita compared to other countries, it still lags behind in life expectancy.
+<p>Other countries pay significantly less than the U.S. does, yet still maintain higher life expectancies. The United States’ average is 79 years with 13.47k PPP costs as of 2023, while South Korea is at 84 years
+    with 4,797.58 PPP costs as of 2023. Its lifespan is only a couple of years off the other countries, yet pays nearly twice as much as they do for healthcare. So, it 
+can be inferred that it may not be the quality of care that is the issue, but instead it may be the method of distribution, culture, etc.</p>
+  <p>The data is consistent with literature findings covering wellness, that spending more on healthcare does not guarantee better healthcare because despite the U.S. paying more for healthcare per capita compared to other countries, it still lags behind in life expectancy.
   However, over focusing on healthcare policy shifts attention away from other policies that can improve health and reduce mortality in the U.S. 
-because social policies may also better health (Reynolds, Megan, and Mauricio, 2018). If U.S. spendings increased for education and incapacity. Healthcare explains only a segment of life expectancy.
+because social policies may also better health (Reynolds, Megan, and Mauricio, 2018).
   </p>
 
   <h3>Limits</h3>
   <p>The methodology is limited as correlation is not causation. The project focuses more on data than on qualitative information, which leaves more room for expanding on what prolongs or shortens life expectancies.
-    The data is limited as the cause of deaths are not quantified, which leaves a blind spot for other variables that could affect how long someone lives.
+    The data is limited as the cause of deaths are not quantified, gender is not differntiated, nor are types of communities, which leaves blind spots for what else could affect how long someone lives.
     If the research were to be expanded, it should combine more qualitative information with quantitative and use datasets outside of healthcare for a more thorough analysis (e.g. education).
 </p>
   ---
   <h3>Resources</h3>
   <p>Reynolds, Megan M, and Mauricio Avendano. “Social Policy Expenditures and Life Expectancy in High-Income Countries.” American Journal of Preventive Medicine, U.S. National Library of Medicine, Jan. 2018, pmc.ncbi.nlm.nih.gov/articles/PMC5739520/.</p>
-<p>The Investopedia Team. “What Is Purchasing Power Parity (PPP), and How Is It Calculated?” Investopedia, 11 May 2026, www.investopedia.com/updates/purchasing-power-parity-ppp/.</p>
+<p>Smil, Vaclav. “China’s Great Famine: 40 Years Later.” BMJ (Clinical Research Ed.), U.S. National Library of Medicine, 18 Dec. 1999, pmc.ncbi.nlm.nih.gov/articles/PMC1127087/. </p>
+  <p>The Investopedia Team. “What Is Purchasing Power Parity (PPP), and How Is It Calculated?” Investopedia, 11 May 2026, www.investopedia.com/updates/purchasing-power-parity-ppp/.</p>
 </head>
 </body>
 </html>
